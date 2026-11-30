@@ -19,9 +19,14 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Descarga datos intradía.")
     ap.add_argument("--symbol", default="GC=F")
     ap.add_argument("--interval", default="60m", help="60m, 30m, 15m, 5m...")
-    ap.add_argument("--period", default="730d", help="Yahoo: máx 730d para 1h.")
+    ap.add_argument("--period", default=None, help="Por defecto se elige solo según el intervalo.")
     ap.add_argument("--out", default="data/gold_1h.csv")
     args = ap.parse_args()
+
+    # Yahoo limita el histórico según la granularidad. Elegimos un período seguro
+    # si no lo pasaste a mano, para no pedir más de lo permitido (y que no falle).
+    if args.period is None:
+        args.period = _periodo_seguro(args.interval)
 
     try:
         import yfinance as yf
@@ -51,6 +56,16 @@ def main() -> int:
     print(f"OK: {len(df)} velas guardadas en {args.out}")
     print(df.tail(3).to_string(index=False))
     return 0
+
+
+def _periodo_seguro(interval: str) -> str:
+    """Período máximo que Yahoo permite según la granularidad del intervalo."""
+    s = interval.lower().strip()
+    if s in ("1m",):
+        return "7d"
+    if s.endswith("m") and s[:-1].isdigit() and int(s[:-1]) < 60:
+        return "59d"          # 5m, 15m, 30m... -> tope ~60 días
+    return "730d"             # 60m / 1h -> ~2 años
 
 
 def _to_utc(s):
