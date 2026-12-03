@@ -134,9 +134,62 @@ def est_barrido(df, n=10, rr=1.5, colchon=0.1):
     return out
 
 
+def est_pullback_suave(df, k_stop=1.0, rr=1.5, cerca=0.6):
+    """Pullback MÁS flexible (da MÁS entradas): en tendencia, entra en cuanto una
+    vela cierra a favor CERCA de la EMA20 (no exige que la pinche con mecha)."""
+    e20 = ema(df["Close"], 20)
+    e50 = ema(df["Close"], 50)
+    a = atr(df, 14)
+    out = []
+    for i in range(50 + 14, len(df)):
+        if np.isnan(e50.iloc[i]) or np.isnan(a.iloc[i]):
+            continue
+        o, c = df["Open"].iloc[i], df["Close"].iloc[i]
+        up = e20.iloc[i] > e50.iloc[i]
+        dn = e20.iloc[i] < e50.iloc[i]
+        dist = abs(c - e20.iloc[i])
+        if up and c > o and c > e50.iloc[i] and dist <= cerca * a.iloc[i]:
+            t = _trade_atr(i, 1, c, a.iloc[i], k_stop, rr, "pullback_suave")
+            if t:
+                out.append(t)
+        elif dn and c < o and c < e50.iloc[i] and dist <= cerca * a.iloc[i]:
+            t = _trade_atr(i, -1, c, a.iloc[i], k_stop, rr, "pullback_suave")
+            if t:
+                out.append(t)
+    return out
+
+
+def est_continuacion(df, n=6, k_stop=1.0, rr=1.5):
+    """Continuación de tendencia (da MÁS entradas): en tendencia, entra cuando el
+    precio ROMPE el máx/mín de las últimas n velas a favor de la tendencia. Momentum."""
+    e20 = ema(df["Close"], 20)
+    e50 = ema(df["Close"], 50)
+    a = atr(df, 14)
+    hi = df["High"].shift(1).rolling(n, min_periods=n).max()
+    lo = df["Low"].shift(1).rolling(n, min_periods=n).min()
+    out = []
+    for i in range(50 + 14, len(df)):
+        if np.isnan(e50.iloc[i]) or np.isnan(a.iloc[i]) or np.isnan(hi.iloc[i]):
+            continue
+        c = df["Close"].iloc[i]
+        up = e20.iloc[i] > e50.iloc[i] and c > e20.iloc[i]
+        dn = e20.iloc[i] < e50.iloc[i] and c < e20.iloc[i]
+        if up and c > hi.iloc[i]:
+            t = _trade_atr(i, 1, c, a.iloc[i], k_stop, rr, "continuacion")
+            if t:
+                out.append(t)
+        elif dn and c < lo.iloc[i]:
+            t = _trade_atr(i, -1, c, a.iloc[i], k_stop, rr, "continuacion")
+            if t:
+                out.append(t)
+    return out
+
+
 ESTRATEGIAS = {
     "quiebre": est_quiebre,
     "pullback": est_pullback,
+    "pullback_suave": est_pullback_suave,
+    "continuacion": est_continuacion,
     "vwap": est_vwap,
     "barrido": est_barrido,
 }
