@@ -10,7 +10,7 @@ Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sob
 ## Reglas de respuesta (importantes)
 - **SIEMPRE traer/analizar datos en vivo (TradingView) ANTES de contestar sobre el mercado.** Nada de opinar de memoria o suponer.
 - **Su tamaño normal de operación es 0.05 lotes.** NO comentar nunca sobre el tamaño de sus operaciones salvo que ella lo pregunte explícitamente.
-- No pushear datos personales de trading (P&L, posiciones) a GitHub.
+- **Registrar cada operación en `DIARIO_OPERACIONES.md`** (entrada/stop/TP/resultado y, lo más importante, la LECCIÓN). Actualizarlo cuando abre o cierra un trade. Este archivo está en `.gitignore` y **se mantiene LOCAL — NO se pushea** (tiene datos personales de P&L). Persiste dentro de esta sesión.
 
 ## Método de trading que usamos
 - Tendencia por EMA20 vs EMA50 (azul arriba de roja = solo largos; abajo = solo cortos).
