@@ -18,6 +18,9 @@ Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sob
 - Análisis **multi-timeframe top-down** (Semanal→Diario→4h→1h→15m). Para day trading, cuando macro e intradía se contradicen, manda el intradía.
 - No operar en el medio del rango: se opera en los bordes (soporte/resistencia).
 
+## Modelo ganador de Nabila (aplicar al abrir una operación)
+Sus mejores trades comparten: entrada en el **rechazo de un borde** (resistencia/soporte), **a favor de la estructura**, con **MAE mínimo** (el precio casi no va en contra = entrada quirúrgica), dejando correr y tomando ganancia antes de que se dé vuelta. Checklist (las 4 = SÍ): ¿en el borde (no el medio)? ¿vela de rechazo? ¿a favor de la estructura? ¿stop e invalidación claros? · Leaks: entrar en el medio, ir contra el intradía, promediar perdedoras.
+
 ## Herramientas del repo (trading-agents/)
 - `amd_oro.py` — Acumulación/Manipulación/Distribución (Wyckoff) multi-timeframe. Corre con yfinance: `python amd_oro.py`.
 - `senal.py`, `backtest_intradia.py`, etc.
