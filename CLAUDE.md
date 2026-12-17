@@ -3,8 +3,8 @@
 Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sobre el mercado.
 
 ## Sobre Nabila
-- Argentina, habla español. **Usar SIEMPRE la hora de Argentina (ART, GMT-3)**, nunca la del broker (MT5/FTMO).
-- Reto **FTMO Phase 2**, opera **oro (XAUUSD)**. Base de cuenta ~10,000 USD, objetivo +500.
+- Argentina, habla español. **Usar SIEMPRE la hora de Argentina (ART, GMT-3)**, nunca la del broker (MT5/FTMO). **NUNCA preguntarle la hora**: sacarla yo del reloj con `TZ='America/Argentina/Buenos_Aires' date`. Ella SIEMPRE opera desde Argentina, es innegociable que yo lo sepa.
+- **Cuenta REAL de FTMO (fondeada), base 10,000 USD. Desde el 17/12/2026 opera en real** (ya pasó el reto). Opera **oro (XAUUSD)**. Disciplina total: lo importante no es ganar un día, es no romper reglas de FTMO (pérdida diaria 5% / total 10%).
 - Toma sus propias entradas. Quiere que yo sea **proactivo y decidido**, no excesivamente cauteloso.
 
 ## Reglas de respuesta (importantes)
