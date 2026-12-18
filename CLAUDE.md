@@ -35,5 +35,11 @@ Sus mejores trades comparten: entrada en el **rechazo de un borde** (resistencia
 - Panel del oro (artifact): https://claude.ai/artifact/PnT3GfUSEGTxqPvqJQ8PdA
 - Rutina matutina automática 7:45 ART (trigger) que actualiza el panel y deja resumen.
 
+## Alertas de precio en los bordes (TradingView) — ACTUALIZAR en cada análisis
+- En CADA análisis/rutina, **actualizar las alertas a los bordes del día** (resistencia = zona SHORT, soporte = zona LONG). Usar `mcp-tv-update-alert` sobre las existentes (NO crear nuevas cada vez, para no acumular). Ponerlas un toque ANTES del borde para que tenga tiempo de mirar el rechazo.
+- Alertas actuales (XAUUSD, OANDA): **ID 6318327475** = resistencia/SHORT · **ID 6318327490** = soporte/LONG. Si no existen (expiradas/borradas), listar con `mcp-tv-list-alerts`/`get-alerts` o recrearlas y anotar los nuevos IDs acá.
+- Mensaje de cada alerta: recordarle "esperá la vela de rechazo, NO entres en el medio, chequeá noticias". Aclarar que OANDA difiere ~$2-5 del FTMO.
+- **Si se agota la cuota de TradingView**: avisarle y pedirle una **captura del gráfico** (ella la manda) para seguir el análisis sin datos en vivo.
+
 ## Comandos para Nabila (PowerShell)
 - Siempre darle los comandos **uno por línea, todos juntos**, para que los pegue de a uno, como arrancando de una PowerShell nueva. Su clone: `C:\Users\nabil\instainsane\trading-agents`.
