@@ -18,6 +18,13 @@ Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sob
 - Análisis **multi-timeframe top-down** (Semanal→Diario→4h→1h→15m). Para day trading, cuando macro e intradía se contradicen, manda el intradía.
 - No operar en el medio del rango: se opera en los bordes (soporte/resistencia).
 
+## Reglas FTMO que pueden BREACHEAR la cuenta (recordárselas, no son opcionales)
+- **Gap trading prohibido**: NO abrir trades alrededor de noticias/eventos macro programados (CPI, PPI, Fed, NFP, BCE...), ni dentro de las ~2h antes del cierre del mercado (ej. viernes antes del finde). Esto convierte "quedate plana en las noticias" en REGLA, no consejo. La rutina matutina ya marca el evento del día en ART para protegerla.
+- **No gambling**: nada de overleverage, all-in, one-sided bets, account rolling. Riesgo fijo y chico.
+- **Consistencia (Best Day / Consistency rule)**: un solo día no puede ser un % desproporcionado de la ganancia total → repartir ganancias en varios días, NO hacer el objetivo en un trade gigante. Nada de hedging/opuestas en oro o correlacionados para repartir ganancia artificialmente.
+- **Tamaño y nº de posiciones parejos**; un trade de oro a la vez (no apilar correlacionados = misma idea, riesgo acumulado).
+- **Uso personal**: solo ella opera su cuenta, sus clicks. Nada de copy-trading, grupos coordinados, ni acceso de terceros. (El uso de IA para ANÁLISIS/educación y entradas manuales es legítimo; lo prohibido es ejecución automática/HFT/manipulación del feed.)
+
 ## Modelo ganador de Nabila (aplicar al abrir una operación)
 Sus mejores trades comparten: entrada en el **rechazo de un borde** (resistencia/soporte), **a favor de la estructura**, con **MAE mínimo** (el precio casi no va en contra = entrada quirúrgica), dejando correr y tomando ganancia antes de que se dé vuelta. Checklist (las 4 = SÍ): ¿en el borde (no el medio)? ¿vela de rechazo? ¿a favor de la estructura? ¿stop e invalidación claros? · Leaks: entrar en el medio, ir contra el intradía, promediar perdedoras.
 
