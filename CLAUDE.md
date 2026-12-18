@@ -31,9 +31,11 @@ Sus mejores trades comparten: entrada en el **rechazo de un borde** (resistencia
 
 ## Herramientas del repo (trading-agents/)
 - `amd_oro.py` — Acumulación/Manipulación/Distribución (Wyckoff) multi-timeframe. Corre con yfinance: `python amd_oro.py`.
+- `mapa_reversion.py` — dónde se da vuelta el precio (distancia a la EMA en ATR, reversión por cajón). `python mapa_reversion.py` o `--csv`.
+- `hurst_oro.py` — exponente de Hurst = modo tendencia/rango por marco (H>0.55 tendencia, ~0.5 azar, <0.45 rango). `python hurst_oro.py` o `--csv`.
 - `senal.py`, `backtest_intradia.py`, etc.
 - Panel del oro (artifact): https://claude.ai/artifact/PnT3GfUSEGTxqPvqJQ8PdA
-- Rutina matutina automática 7:45 ART (trigger) que actualiza el panel y deja resumen.
+- Rutina matutina automática 7:45 ART (trigger) que actualiza el panel y deja resumen. **Incluye el MODO del mercado (Hurst) de 1h y 15m**, calculado con las mismas velas de TradingView que se bajan para la estructura (count 400, sin llamadas de más). Si el modo es RANGO → fadear bordes; si TENDENCIA → seguir envión.
 
 ## Alertas de precio en los bordes (TradingView) — ACTUALIZAR en cada análisis
 - En CADA análisis/rutina, **actualizar las alertas a los bordes del día** (resistencia = zona SHORT, soporte = zona LONG). Usar `mcp-tv-update-alert` sobre las existentes (NO crear nuevas cada vez, para no acumular). Ponerlas un toque ANTES del borde para que tenga tiempo de mirar el rechazo.
