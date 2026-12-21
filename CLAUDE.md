@@ -39,7 +39,7 @@ Sus mejores trades comparten: entrada en el **rechazo de un borde** (resistencia
 
 ## Alertas de precio en los bordes (TradingView) — ACTUALIZAR en cada análisis
 - En CADA análisis/rutina, **actualizar las alertas a los bordes del día** (resistencia = zona SHORT, soporte = zona LONG). Usar `mcp-tv-update-alert` sobre las existentes (NO crear nuevas cada vez, para no acumular). Ponerlas un toque ANTES del borde para que tenga tiempo de mirar el rechazo.
-- Alertas actuales (XAUUSD, OANDA): **ID 6318327475** = resistencia/SHORT · **ID 6318327490** = soporte/LONG. Si no existen (expiradas/borradas), listar con `mcp-tv-list-alerts`/`get-alerts` o recrearlas y anotar los nuevos IDs acá.
+- Alertas actuales (XAUUSD, OANDA): **BORRADAS el 21/12** (los IDs viejos 6318327475/6318327490 ya NO existen; se borraron para recrear en los bordes nuevos pero la cuota de TV se agotó antes de crearlas). **PENDIENTE: recrear 2 alertas** y anotar los nuevos IDs acá (NO usar `update-alert` sobre los IDs viejos, están muertos). Niveles pendientes (lun 21/12): LONG soporte cross_down ~3630 · SHORT resistencia cross_up ~3662 (ajustar al rango vigente al momento de crearlas).
 - Mensaje de cada alerta: recordarle "esperá la vela de rechazo, NO entres en el medio, chequeá noticias". Aclarar que OANDA difiere ~$2-5 del FTMO.
 - **Si se agota la cuota de TradingView**: avisarle y pedirle una **captura del gráfico** (ella la manda) para seguir el análisis sin datos en vivo.
 
