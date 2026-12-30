@@ -19,7 +19,7 @@ Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sob
 - No operar en el medio del rango: se opera en los bordes (soporte/resistencia).
 
 ## Reglas FTMO que pueden BREACHEAR la cuenta (recordárselas, no son opcionales)
-- **Gap trading prohibido**: NO abrir trades alrededor de noticias/eventos macro programados (CPI, PPI, Fed, NFP, BCE...), ni dentro de las ~2h antes del cierre del mercado (ej. viernes antes del finde). Esto convierte "quedate plana en las noticias" en REGLA, no consejo. La rutina matutina ya marca el evento del día en ART para protegerla.
+- **Gap trading / ventana de noticias**: la restricción REAL de su cuenta (aclarada por Nabila el 30/12) es **NO abrir ni cerrar dentro de los 2 min ANTES ni los 2 min DESPUÉS** de un evento macro de alto impacto (CPI, PPI, PCE, Fed/FOMC, NFP, BCE...). NO es "media hora/varias horas alrededor" → NO ser excesivamente cauteloso con esto (CLAUDE.md manda ser decidido). Abrir 20-30 min antes/después está PERMITIDO. Aparte, holdear a través del evento es legal pero mete volatilidad (nota de riesgo, no de regla; decide ella). La rutina matutina marca el evento del día en ART. (Separado: evitar quedar expuesta ~2h antes del cierre del viernes por el gap del finde.)
 - **No gambling**: nada de overleverage, all-in, one-sided bets, account rolling. Riesgo fijo y chico.
 - **Consistencia (Best Day / Consistency rule)**: un solo día no puede ser un % desproporcionado de la ganancia total → repartir ganancias en varios días, NO hacer el objetivo en un trade gigante. Nada de hedging/opuestas en oro o correlacionados para repartir ganancia artificialmente.
 - **Tamaño y nº de posiciones parejos**; un trade de oro a la vez (no apilar correlacionados = misma idea, riesgo acumulado).
