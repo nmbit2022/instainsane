@@ -18,6 +18,14 @@ Instrucciones permanentes para este trabajo. Leer SIEMPRE antes de responder sob
 - Análisis **multi-timeframe top-down** (Semanal→Diario→4h→1h→15m). Para day trading, cuando macro e intradía se contradicen, manda el intradía.
 - No operar en el medio del rango: se opera en los bordes (soporte/resistencia).
 
+### Checklist de análisis ANTES de decir dirección (SIEMPRE, orden fijo — validado en entrenamiento WickRank 31/12)
+1. **Estructura:** ¿máximos/mínimos más altos (alcista) o más bajos (bajista)? ¿EMAs alineadas y con pendiente? ¿precio arriba o abajo de ellas?
+2. **Borde:** ¿el precio está PEGADO a un soporte/resistencia (máx/mín de ayer, nivel testeado) o hay AIRE hasta el próximo? → define si es reversión o continuación.
+3. **Volumen:** las barras de abajo = participación. Alto = convicción; bajo = flojo. Ruptura con volumen alto = válida; con volumen bajo = sospechá (falsa). **Retroceso con volumen BAJO = sano** (nadie pelea la tendencia) → buena entrada a favor. Barra gigante tras un movimiento largo = posible **clímax/agotamiento** → reversión. En oro es **tick volume** (proxy): comparar tamaño RELATIVO entre velas. El número al lado de "Volumes" en MT5 = valor exacto de la vela del cursor.
+4. **Delta / order flow (compras menos ventas):** delta sube = mandan compradores; baja = vendedores. Confirma quién gana la pelea. **Divergencia** (precio hace nuevo extremo pero delta NO acompaña) = aviso de reversión. (En su MT5 quizá no hay delta nativo; el concepto es leer quién domina.)
+→ Recién con los 4 se dice LONG/SHORT. NUNCA saltar a la dirección sin analizarlos.
+- **REGLA DEL BORDE (leak clave, me costó un puzzle):** en un borde fuerte la pregunta es **"¿rebota o rompe?"**, NO "¿sigue la tendencia?". **NO shortear HACIA el soporte ni comprar HACIA la resistencia** — en el borde se busca el RECHAZO/reversión (modelo ganador de Nabila). Solo en tendencia CON espacio al próximo borde = continuación a favor. Nabila tiene mejor ojo que yo para los giros en los extremos (lo probó con los rebotes de 3516 en el oro real) → tomarlo en serio.
+
 ## Reglas FTMO que pueden BREACHEAR la cuenta (recordárselas, no son opcionales)
 - **Gap trading / ventana de noticias**: la restricción REAL de su cuenta (aclarada por Nabila el 30/12) es **NO abrir ni cerrar dentro de los 2 min ANTES ni los 2 min DESPUÉS** de un evento macro de alto impacto (CPI, PPI, PCE, Fed/FOMC, NFP, BCE...). NO es "media hora/varias horas alrededor" → NO ser excesivamente cauteloso con esto (CLAUDE.md manda ser decidido). Abrir 20-30 min antes/después está PERMITIDO. Aparte, holdear a través del evento es legal pero mete volatilidad (nota de riesgo, no de regla; decide ella). La rutina matutina marca el evento del día en ART. (Separado: evitar quedar expuesta ~2h antes del cierre del viernes por el gap del finde.)
 - **No gambling**: nada de overleverage, all-in, one-sided bets, account rolling. Riesgo fijo y chico.
